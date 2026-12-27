@@ -31,7 +31,7 @@ Gotoh, Koba, and Kato each confirmed the artwork and program are free to use,
 modify, and redistribute; oneko / xneko are treated as public domain by Debian,
 the FSF, and Fedora.
 
-- Provenance: <https://www.3bit.co.jp/~sasaki/oneko/COPYRIGHTS>.
+- Provenance: <https://www.3bit.co.jp/~sasaki/oneko/COPYRIGHTS>. ([archive](https://web.archive.org/web/20260904132407/https://www.3bit.co.jp/~sasaki/oneko/COPYRIGHTS))
 - Bitmap source: <http://www.daidouji.com/oneko/> (oneko-1.2.sakura.5, `bitmaps/neko/`).
 
 Not bundled on purpose: the BSD daemon bitmaps (Copyright 1988 Marshall Kirk
@@ -40,4 +40,4 @@ Kodansha) that ship in the same tarball.
 
 ## Related links
 
-- [Neko: History of a Software Pet | Eliot Akira](https://eliotakira.com/neko/)
+- [Neko: History of a Software Pet | Eliot Akira](https://eliotakira.com/neko/) ([archive](https://web.archive.org/web/20261203065021/https://eliotakira.com/neko/))
